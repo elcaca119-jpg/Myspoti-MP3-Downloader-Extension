@@ -1,0 +1,34 @@
+{
+  "id": "io.github.elrandom.playlistmp3",
+  "name": "Playlist MP3 Downloader",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "apiVersion": 1,
+  "author": "Elrandom",
+  "description": "Busca grabaciones MP3 con licencias abiertas en Internet Archive y las ofrece al descargador nativo de Myspoti.",
+  "homepage": "https://github.com/elcaca119-jpg/Myspoti-MP3-Downloader-Extension",
+  "main": "main.js",
+  "actions": [
+    {
+      "name": "download.source",
+      "why": "Busca MP3 con licencia abierta para descargar desde tus listas."
+    },
+    {
+      "name": "network",
+      "hosts": [
+        "archive.org",
+        "*.archive.org"
+      ],
+      "why": "Consulta metadatos y archivos autorizados en Internet Archive."
+    }
+  ],
+  "category": "tools",
+  "tags": [
+    "mp3",
+    "downloads",
+    "playlist",
+    "creative commons",
+    "offline"
+  ],
+  "changelog": "Primera versión: búsqueda de MP3 con licencias abiertas y comprobación aproximada de duración."
+}
